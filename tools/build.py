@@ -66,7 +66,7 @@ def task(c):
     if c['scadenza']:
         due = f'<span class="badge b-due">{E(c["quando"])}</span>'
     prio = c['prio']
-    pcls = {'Obbligatorio': 'b-must', 'Consigliato': 'b-soft', 'Facoltativo': 'b-opt', 'Fatto': 'b-ok'}[prio]
+    pcls = {'Obbligatorio': 'b-must', 'Consigliato': 'b-soft', 'Facoltativo': 'b-opt', 'Fatto': 'b-ok', 'In sospeso': 'b-warn'}[prio]
     body = ''
     if c.get('orario'):
         body += f'<div class="when"><p><strong>Orario consigliato:</strong> {E(c["orario"])}</p>'
@@ -120,11 +120,10 @@ def sec_prenotazioni():
         'Nessuna caparra, nessuna garanzia carta, nessuna penale di cancellazione',
         'Il tavolo viene tenuto 15 minuti: arrivate puntuali'],
         foot([('tel', 'ali'), ('p', 'ali'), ('u', 'https://www.aliocakbasi.com/rezervasyon-yap', 'aliocakbasi.com')])))
-    c.append(card('🍽️ Cena 3/1 · Serica Karaköy', ('Confermata · 20:30', 'b-ok'), [
-        'Domenica 3 gennaio alle 20:30, 2 persone, slot di 90 minuti fino alle 22:00 (conferma via email, in turco)',
-        'Nessuna caparra, nessuna carta a garanzia, nessuna penale',
-        'Cena di saluto dell\'ultima sera'],
-        foot([('tel', 'serica'), ('mail', 'reservation@sericarestaurant.com'), ('p', 'serica')])))
+    c.append(card('🍽️ Cena 3/1 · Serica annullata', ('Da scegliere', 'b-warn'), [
+        'Prenotazione di domenica 3 gennaio alle 20:30 annullata il 19/12',
+        'Il mio consiglio per la cena di saluto: Balıkçı Sabahattin, a 5 minuti dall\'hotel. Alternative in Dove mangiare'],
+        foot([('tel', 'sabahattin'), ('p', 'sabahattin'), ('a', '#mangiare', 'Dove mangiare')])))
     c.append(card('🍽️ Cena del 31/12 · ancora da decidere', ('Decidere entro 20/12', 'b-warn'), [
         'Opzione: Palude Sultanahmet, online alle 20:30 o 21:00, senza caparra (verificato il 12/12, nessuna prenotazione fatta)',
         'Prima chiamare per escludere il menù fisso di Capodanno',
@@ -144,28 +143,23 @@ def sec_prenotazioni():
 
 def sec_biglietti():
     t = []
-    t.append(card('🎟️ Topkapı + Harem + Santa Irene', ('2.750 TL a persona', 'b-soft'), [
+    t.append(card('🎟️ Topkapı + Harem + Santa Irene', ('✓ Presi · 2 persone', 'b-ok'), [
         '<b>Sabato 2/1 alle 09:00</b> (09:00–12:30) · visita di circa 3–3,5 ore, Harem per primo',
-        'E-ticket ufficiale Palazzi Nazionali (Millî Saraylar) in pre-vendita per stranieri: valido solo dal 1/1 al 31/3/2027, quindi va bene per il 2 gennaio e non prima. QR a uso singolo, scegliete Foreign Visitor.',
-        'In alternativa biglietteria al cancello 9:00–17:00'], foot([('u', 'https://www.millisaraylar.gov.tr/Bilet/BiletAl', 'E-ticket ufficiale Palazzi Nazionali')])))
-    t.append(card('🎟️ Santa Sofia, galleria dei mosaici', ('25 € a persona', 'b-soft'), [
-        '<b>Sabato 2/1 alle 14:00</b> (14:00–15:15) · visita di 60–75 minuti più coda',
-        'Venditore autorizzato DEM Museums: salta la biglietteria, non i controlli. Museum Pass non valido, inverno 9:00–19:30, ultimo biglietto alle 19:00.',
-        'Scegliete la sola galleria, non un pacchetto con musei aggiuntivi'], foot([('u', 'https://booking.demmuseums.com/', 'DEM Museums, venditore autorizzato')])))
-    t.append(card('🎟️ Cisterna Basilica', ('1.950–2.250 TL (da verificare)', 'b-soft'), [
+        'Comprati il 19/12 sul sito ufficiale: 5.500 TL in totale, validi dal 1/1 al 31/3/2027. QR nell\'email di Milli Saraylar.'], foot([('u', 'https://mail.google.com/mail/u/rodolfo.magi@gmail.com/#all/1a28f1c4d6155cc9', 'Biglietti (email)')])))
+    t.append(card('🎟️ Cisterna Basilica', ('✓ Presi · 2 persone', 'b-ok'), [
         '<b>Sabato 2/1 alle 15:30</b> (15:30–16:15) · visita 40–50 minuti',
-        'E-biglietto ufficiale con QR via email, valido 30 giorni dall\'acquisto: si può comprare già ora. Aperta tutti i giorni 9:00–18:00, niente sessione serale fino alle 22:00.',
-        'Prezzo stranieri non pubblicato chiaramente: ultime tariffe note, controllate l\'importo prima di pagare. Da giugno 2026 gestisce la Direzione Generale delle Fondazioni: il vecchio yerebatan.com non è più ufficiale.'],
-        foot([('u', 'https://yerebatansarnici.gov.tr/en/', 'Sito ufficiale Cisterna')])))
-    t.append(card('🎟️ Palazzo Dolmabahçe', ('2.000 TL a persona', 'b-soft'), [
-        '<b>Domenica 3/1 dopo la Moschea Blu</b>: 10:30 nella Page attuale, 09:45–12:15/12:30 nella versione condivisa · visita 2–2,5 ore',
-        'Stesso portale di Topkapı: scegliete Dolmabahçe e Foreign Visitor. Validità circa 90 giorni. Chiuso lunedì e 1 gennaio.',
-        'In alternativa biglietteria 9:00–17:00'], foot([('u', 'https://www.millisaraylar.gov.tr/Bilet/BiletAl', 'E-ticket ufficiale Palazzi Nazionali')])))
+        'Comprati il 19/12 sul sito ufficiale: 2 × 2.250 TL, un ingresso a persona, validi fino al 19/3/2027. QR e PDF nell\'email di Yerebatan Sarnıcı.'], foot([('u', 'https://mail.google.com/mail/u/rodolfo.magi@gmail.com/#all/1a28f239e8a36360', 'Biglietti (email)')])))
+    t.append(card('🎟️ Palazzo Dolmabahçe', ('✓ Presi · 2 persone', 'b-ok'), [
+        '<b>Domenica 3/1 verso le 10:30</b>, dopo la Moschea Blu · visita 2–2,5 ore',
+        'Comprati il 19/12 sul sito ufficiale: 4.800 TL in totale, validi fino al 19/3/2027. QR nell\'email di Milli Saraylar. Chiuso lunedì e 1 gennaio.'], foot([('u', 'https://mail.google.com/mail/u/rodolfo.magi@gmail.com/#all/1a28f2f649839a77', 'Biglietti (email)')])))
+    t.append(card('🎟️ Santa Sofia, galleria dei mosaici', ('In sospeso · non prenotata', 'b-warn'), [
+        '<b>Eventualmente sabato 2/1 alle 14:00</b> (14:00–15:15) · 60–75 minuti più coda',
+        'Avete scelto di non prenotare: se vi va, biglietto in loco (25 € a persona), mettendo in conto la coda. Museum Pass non valido, inverno 9:00–19:30, ultimo biglietto alle 19:00.'], foot([('u', 'https://booking.demmuseums.com/', 'DEM Museums, venditore autorizzato')])))
     warn = ('<div class="note-box">⚠️ <p><b>Attenzione ai siti imitazione:</b> molti rivenditori copiano nomi e grafica ufficiali con ricarichi. '
             'Palazzi: millisaraylar.gov.tr (finisce in .gov.tr). Santa Sofia: booking.demmuseums.com. Cisterna: yerebatansarnici.gov.tr. '
             'Se il prezzo supera 2.750 TL, 2.000 TL o 25 €, non siete sul canale ufficiale. Moschee e bazar sono gratuiti; la Torre di Galata la vedrete solo da sotto, senza biglietto.</p></div>')
-    return ('<section id="biglietti"><h2>Biglietti monumenti: solo online ufficiale</h2><p class="sub">Comprarli prima è facoltativo ma consigliato, entro il 28/12: '
-            'si salta la coda alla biglietteria, non i controlli di sicurezza.</p><div class="grid2">' + ''.join(t) + '</div>' + warn + '</section>')
+    return ('<section id="biglietti"><h2>Biglietti monumenti</h2><p class="sub">Topkapı, Cisterna e Dolmabahçe presi il 19/12 per entrambi: i link aprono le email con i QR (solo dal vostro account Gmail). '
+            'Santa Sofia resta in sospeso.</p><div class="grid2">' + ''.join(t) + '</div>' + warn + '</section>')
 
 def sec_pass():
     rows = [('Carta anonima İstanbulkart (non rimborsabile, credito a parte)', '165 TL'), ('Corsa standard con la carta', '46,20 TL'),
@@ -249,27 +243,34 @@ def sec_mangiare():
     g.append(('2 gennaio · Karaköy (Ali Ocakbaşı confermata · alternative come suggerimenti)', [
         rest('Ali Ocakbaşı Karaköy', ('✓ Confermata · 2/1 20:30', 'b-ok'), 'Grill / kebab, Bib Gourmand', 'Carni e verdure alla brace, mezze, vista sul Corno d\'Oro dal quarto piano. Aperto indicativamente 12:00–23:00. Tavolo tenuto 15 minuti.', [('tel', 'ali'), ('u', 'https://www.aliocakbasi.com/rezervasyon-yap', 'Sito ufficiale'), ('u', 'https://guide.michelin.com/us/en/istanbul-province/istanbul/restaurant/ali-ocakbas%C4%B1', 'Guida Michelin'), ('p', 'ali')]),
         rest('Karaköy Lokantası', ('Suggerimento · solo telefono', 'b-soft'), 'Lokanta / meyhane, Bib Gourmand', 'Sala con piastrelle, mezze, levrek marin, Hünkar Beğendi. Cena lun–sab 17:30–24:00; controllate il conto. Niente prenotazione online.', [('tel', 'karakoy_lokantasi'), ('u', 'https://www.karakoylokantasi.com/en/info', 'Sito'), ('p', 'karakoy_lokantasi')]),
-        rest('Serica Karaköy (per il 2/1)', ('Suggerimento online', 'b-soft'), 'Alternativa prenotabile online', 'Il 12/12, per sabato 2 gennaio erano disponibili 20:00, 20:15 e 20:30, slot da 90 minuti. Serica è invece la cena confermata di domenica 3.', [('u', 'https://www.sericarestaurant.com/reservations', 'Prenota online')]),
         rest('Rakofoli', ('Suggerimento · solo modulo di richiesta', 'b-soft'), 'Alternativa a Karaköy', 'Solo modulo di richiesta senza disponibilità in tempo reale: non è una prenotazione istantanea.', [('p', 'rakofoli')]),
         rest('Vefa Bozacısı', ('Senza prenotazione · solo contanti', 'b-soft'), 'Boza dal 1876', 'Miglio fermentato, cannella e ceci tostati: la sosta invernale per eccellenza dopo il Gran Bazar.', [('p', 'vefa')]),
     ]))
-    g.append(('3 gennaio · Eminönü e Karaköy (Serica confermata · alternative come suggerimenti)', [
+    g.append(('3 gennaio · Eminönü, cena di saluto da scegliere (Serica annullata)', [
         rest('Hamdi Restaurant', ('Prenotazione consigliata', 'b-warn'), 'Kebab con vista, Eminönü', 'Cucina di Urfa e Gaziantep: kebab al pistacchio, lahmacun, insalata Gavurdağı. Chiedete un tavolo con vista e verificate l\'apertura domenicale.', [('tel', 'hamdi'), ('p', 'hamdi')]),
         rest('Balık ekmek a Eminönü', ('Senza prenotazione', 'b-soft'), 'Street food sul lungomare', 'Panino con sgombro alla griglia dalle barche, con şalgam o succo di sottaceti. L\'alternativa semplice a Hamdi.', [('p', 'balik')]),
-        rest('Serica Karaköy', ('✓ Confermata · 3/1 20:30', 'b-ok'), 'Cena di saluto', 'Slot di 90 minuti fino alle 22:00, nessuna caparra o penale.', [('tel', 'serica'), ('mail', 'reservation@sericarestaurant.com'), ('u', 'https://www.sericarestaurant.com/reservations', 'Sito ufficiale'), ('p', 'serica')]),
+        rest('Balıkçı Sabahattin', ('Il mio consiglio per il 3/1 · da prenotare', 'b-warn'), 'Pesce e mezze, a 5 minuti dall\'hotel', 'Consigliato dall\'hotel: casa ottomana restaurata, pesce e mezze ottimi, clientela anche locale. Aperto tutti i giorni a pranzo e cena, fascia €€ secondo l\'hotel.', [('tel', 'sabahattin'), ('u', 'https://www.balikcisabahattin.com/?lang=en', 'Sito'), ('p', 'sabahattin')]),
+        rest('Mürver', ('Alternativa 3/1 · da prenotare', 'b-soft'), 'Alla brace con vista sul Bosforo, Karaköy', 'Consigliato dall\'hotel: cucina sul fuoco vivo, polpo alla griglia, agnello. Cena tutti i giorni dalle 18:00, fascia €€€. WhatsApp +90 535 570 07 41.', [('tel', 'murver'), ('u', 'http://www.murverrestaurant.com/?lang=en', 'Sito'), ('p', 'murver')]),
         rest('Mükellef Karaköy', ('Suggerimento · telefono o WhatsApp', 'b-soft'), 'Meyhane moderna', 'Dello chef Arda Türkmen: mezze, rakı e vista. Nella settimana di Capodanno serve prenotare; walk-in quasi mai accettati; niente online.', [('tel', 'mukellef'), ('u', 'https://mukellefkarakoy.com/', 'Sito'), ('p', 'mukellef')]),
         rest('Sen\'den Karaköy', ('Suggerimento · OpenTable', 'b-soft'), 'Alternativa online, orari fuori fascia', 'Il 12/12, per il 3 gennaio alle 20:00 non c\'era posto; restavano 17:45 o 21:00.', [('u', 'https://www.opentable.com/r/senden-beyoglu', 'OpenTable'), ('p', 'senden')]),
         rest('Karaköy Güllüoğlu', ('Senza prenotazione', 'b-soft'), 'Baklava dal 1949', 'Il baklava di riferimento, pistacchio e noci, servizio al banco: la sosta tra Dolmabahçe ed Eminönü se siete in anticipo.', [('p', 'gulluoglu')]),
     ]))
+    g.append(('Consigliati dal vostro hotel (Ibrahim Pasha)', [
+        rest('Giritli', ('A piedi · da prenotare', 'b-soft'), 'Meyhane di mezze, 10 min dall\'hotel', 'Casa ottomana in una via tranquilla: oltre dodici mezze e pesce, solo menù degustazione (55 o 65 € a testa, bevande escluse). Aperto tutti i giorni 13:00–24:00. Buono anche per vegetariani.', [('tel', 'giritli'), ('p', 'giritli')]),
+        rest('Khorasani', ('A piedi · aperto fino a tardi', 'b-soft'), 'Ocakbaşı, cucina di Antep e Antakya', 'Per l\'hotel il miglior kebab di Sultanahmet: şiş, fıstıklı al pistacchio, ali nazik. Aperto tutti i giorni 11:00–2:00: utile anche il 31 o il 1/1.', [('tel', 'khorasani'), ('p', 'khorasani')]),
+        rest('Pandeli', ('Solo pranzo', 'b-soft'), 'Cucina turca storica, sopra il Bazar delle Spezie', 'Dal 1901, piatti ottomani quasi dimenticati, niente alcol. Alternativa a Hamdi per il pranzo del 3/1 a Eminönü: verificate l\'apertura domenicale.', [('tel', 'pandeli'), ('p', 'pandeli')]),
+        rest('Karaköy Lokantası', ('Il preferito dell\'hotel · lun–sab', 'b-soft'), 'Meyhane a Karaköy', 'Il loro ristorante preferito in città, menù che cambia ogni giorno. Valido per il 2/1 se volete cambiare; la domenica sera è chiuso.', [('tel', 'karakoy_lokantasi'), ('p', 'karakoy_lokantasi')]),
+        rest('Aheste', ('Beyoğlu · prenotazione consigliata', 'b-soft'), 'Bistrot di mezze moderne', 'Menù corto di mezze calde e fredde, atmosfera rilassata, molto richiesto. Breve taxi dall\'hotel.', [('tel', 'aheste'), ('u', 'http://www.ahesterestaurant.com/', 'Sito'), ('p', 'aheste')]),
+    ]))
     out = ''
     for title, cards in g:
         out += f'<div class="rest-group"><h3 class="rest-day">🍽️ {E(title)}</h3><div class="grid2">{"".join(cards)}</div></div>'
-    return ('<section id="mangiare"><h2>Dove mangiare</h2><p class="sub">Cene del 2 (Ali Ocakbaşı) e del 3 (Serica) confermate alle 20:30, senza caparra né penale. '
+    return ('<section id="mangiare"><h2>Dove mangiare</h2><p class="sub">Cena del 2 (Ali Ocakbaşı) confermata alle 20:30; Serica del 3 annullata, cena di saluto da scegliere. '
             'Il resto sono suggerimenti, verificati il 12 dicembre per 2 persone. Il 31 e il 1/1 gli orari possono cambiare.</p>' + out +
             '<div class="note-box">🚫 <p><b>Da evitare in queste date:</b> Nato Lokantası a Karaköy (apre solo nei giorni feriali) e il Gran Bazar il 1 e il 3 gennaio (chiuso).</p></div></section>')
 
 def sec_prima():
-    budget = [('Biglietti monumenti (Topkapı, Dolmabahçe, Santa Sofia, Cisterna), per 2', '~300 €'), ('Hamam Cağaloğlu, facoltativo, 95 € a persona', '190 €'),
+    budget = [('Biglietti Topkapı, Cisterna e Dolmabahçe per 2 (pagati)', '14.800 TL'), ('Santa Sofia galleria, in sospeso', '25 € a persona'), ('Hamam Cağaloğlu, facoltativo, 95 € a persona', '190 €'),
               ('Assicurazione viaggio', '~35 €'), ('eSIM Airalo', '16–18 $'), ('Trasporti: carica İstanbulkart, più qualche taxi il 1/1', '700–900 TL'),
               ('Cene e pranzi', 'A scelta'), ('Parcheggio Planet Parking', 'Già pagato')]
     b = ''.join(f'<div class="price-row"><span>{E(a)}</span><b>{E(v)}</b></div>' for a, v in budget)
@@ -293,7 +294,7 @@ def sec_correzioni():
      ('31/12: niente street food a Taksim', 'Arrivando verso le 21:00–21:30, Kızılkayalar e Nevizade a İstiklal non hanno più senso, anche perché Taksim/İstiklal è chiusa al traffico dalle 14:00. Cena tra Sultanahmet e Sirkeci, mezzanotte in piazza Sultanahmet o sul Ponte di Galata; Taksim solo con i mezzi notturni.'),
      ('1/1: Asia con rientro nel tardo pomeriggio', 'Traghetto da Eminönü con tram T1 o a piedi, non a piedi da Taksim a Kabataş (Kabataş è il piano B se il corteo chiude Eminönü/Galata). Çiya a pranzo, rientro verso le 17:00–17:30 verso Eminönü o Karaköy e cena sul lato europeo, senza prenotazione: niente cena asiatica né backup a Moda.'),
      ('2/1: niente marcia di avvicinamento', 'Via i 4 km a piedi da Taksim all\'alba: Topkapı, Santa Sofia e Cisterna sono a 5–10 minuti dall\'hotel. La Moschea Blu passa al 3 mattina, così Topkapı, Ippodromo, pranzo e Gran Bazar respirano.'),
-     ('3/1: Moschea Blu all\'apertura, Dolmabahçe in tram', 'Tram T1 Sultanahmet → Kabataş invece della discesa a piedi da Taksim; Galata con la torre solo da sotto; Serica a Karaköy si raggiunge e si lascia in tram T1, senza la salita verso Taksim.'),
+     ('3/1: Moschea Blu all\'apertura, Dolmabahçe in tram', 'Tram T1 Sultanahmet → Kabataş invece della discesa a piedi da Taksim; Galata con la torre solo da sotto; Karaköy si raggiunge e si lascia in tram T1, senza la salita verso Taksim.'),
      ('Topkapı il 1 gennaio: trattato come chiuso', 'Da regolamento è chiuso il martedì e il 1 gennaio; nel 2024–2026 è stato aperto in via straordinaria 10:00–17:00 con avviso a fine dicembre. Se l\'avviso 2027 lo apre, è un bonus.'),
      ('Biglietti: l\'e-ticket ufficiale esiste', 'Non è vero che online ci siano solo rivenditori: Palazzi Nazionali (millisaraylar.gov.tr), DEM Museums per Santa Sofia e la Cisterna (yerebatansarnici.gov.tr) vendono e-ticket ufficiali. La Cisterna chiude alle 18:00, senza la sessione serale fino alle 22:00.'),
      ('Santa Sofia: orari invernali', 'Galleria 25 €, inverno 9:00–19:30 con ultimo biglietto alle 19:00, venerdì pausa circa 12:00–14:00/14:30, Museum Pass non valido.'),
@@ -346,7 +347,7 @@ def page():
     <div class="topbar"><p class="dates">31 dicembre 2026 – 4 gennaio 2027 · base Sultanahmet</p>
       <button type="button" id="themeBtn" class="theme-btn" aria-label="Cambia tema">◐ <span id="themeLbl">Auto</span></button></div>
     <h1>Istanbul a Capodanno</h1>
-    <p class="lede">Rodolfo e Carlotta. Il 31 l'arrivo, il 1 l'Asia, il 2 Sultanahmet e Gran Bazar, il 3 Moschea Blu, Dolmabahçe e Galata. Cene del 2 e del 3 gennaio confermate alle 20:30 · cena del 31 da decidere.</p>
+    <p class="lede">Rodolfo e Carlotta. Il 31 l'arrivo, il 1 l'Asia, il 2 Sultanahmet e Gran Bazar, il 3 Moschea Blu, Dolmabahçe e Galata. Cena del 2 confermata alle 20:30 · cene del 31 e del 3 da decidere.</p>
     <div class="pills">
       <span class="pill">⏳ <span id="countdown">31 dic – 4 gen</span></span>
       <span class="pill">🛏️ Hotel Ibrahim Pasha</span>

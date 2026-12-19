@@ -8,6 +8,12 @@ def clean(u):
     return u.replace("'", '%27').replace('"', '%22')
 
 EXACT = {
+ 'sabahattin': "https://www.google.com/maps/place/Balikci+Sabahattin/@41.0044869,28.9783189,17z/data=!3m1!4b1!4m5!3m4!1s0x14cab9bb8ff946a9:0x9ac247ce5e289e8e!8m2!3d41.0044829!4d28.9805076",
+ 'giritli': "https://www.google.com/maps/place/Giritli+Restaurant/@41.0036432,28.9785146,17z/data=!3m1!4b1!4m5!3m4!1s0x14cab98e79ab22ef:0x9aacc06dee3ac3ef!8m2!3d41.0036392!4d28.9807033",
+ 'khorasani': "https://www.google.com/maps/place/Khorasani+Restaurant/@41.0082658,28.974133,17z/data=!3m1!4b1!4m5!3m4!1s0x14cab9095726f94d:0x9daedd55bc4513cf!8m2!3d41.0082618!4d28.9763217",
+ 'murver': "https://www.google.com/maps/place/M%C3%BCrver+Restaurant/@41.0247803,28.9779067,17z/data=!3m1!4b1!4m5!3m4!1s0x14cab9dc4391bda9:0x988a1379d378218e!8m2!3d41.0247763!4d28.9800954",
+ 'pandeli': "https://www.google.com/maps/place/Pandeli+Restaurant+-+M%C4%B1s%C4%B1r+%C3%87ar%C5%9F%C4%B1s%C4%B1/@41.0169862,28.9691598,17z/data=!3m1!4b1!4m5!3m4!1s0x14cab7663de8683f:0xa1b1f4b429c59afb!8m2!3d41.0169822!4d28.9713485",
+ 'aheste': "https://www.google.com/maps/place/Aheste/@41.0292198,28.9708812,17z/data=!3m1!4b1!4m5!3m4!1s0x14cab9e0ab337dcb:0xd824dbebd5f2405b!8m2!3d41.0292158!4d28.9730699",
  'ist': "https://www.google.com/maps/place/Istanbul+Airport/@41.2629649,28.7325955,15z/data=!3m1!4b1!4m6!3m5!1s0x409ffff60abc95a9:0x380ce02cc824e506!8m2!3d41.2761476!4d28.7287349!16s%2Fm%2F0q3_6fq",
  'hotel': "https://www.google.com/maps/place/Hotel+Ibrahim+Pasha/@41.0058984,28.9715986,17z/data=!3m1!4b1!4m9!3m8!1s0x14cab99797d1e859:0xec85a94111d74e25!5m2!4m1!1i2!8m2!3d41.0058984!4d28.9741735!16s%2Fg%2F1tk40nkg",
  'sultanahmet_sq': "https://www.google.com/maps/place/Piazza+Sultanahmet/@41.0072865,28.9771329,18z/data=!3m1!4b1!4m6!3m5!1s0x14cab9ed7c4b79d9:0x5ee51f40833177f0!8m2!3d41.0063286!4d28.9757051!16zL20vMDF4dDgy",
@@ -37,6 +43,12 @@ EXACT = {
 
 # key: (display name, search query used for search fallback and for directions)
 PLACES = {
+ 'sabahattin': ('Balıkçı Sabahattin', 'Balıkçı Sabahattin, Cankurtaran, Istanbul'),
+ 'giritli': ('Giritli', 'Giritli Restaurant, Cankurtaran, Istanbul'),
+ 'khorasani': ('Khorasani', 'Khorasani Restaurant, Sultanahmet, Istanbul'),
+ 'murver': ('Mürver', 'Mürver Restaurant, Kemankeş Caddesi, Karaköy, Istanbul'),
+ 'pandeli': ('Pandeli', 'Pandeli, Mısır Çarşısı, Istanbul'),
+ 'aheste': ('Aheste', 'Aheste, Beyoğlu, Istanbul'),
  'planet': ("Planet Parking", "Planet Parking, Via del Gregge 19, Lonate Pozzolo"),
  'mxp': ("Malpensa Terminal 1", "Aeroporto di Milano Malpensa Terminal 1"),
  'ist': ("Istanbul Airport (IST)", "Istanbul Airport IST, Istanbul"),
