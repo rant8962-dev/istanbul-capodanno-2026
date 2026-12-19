@@ -145,13 +145,13 @@ def sec_biglietti():
     t = []
     t.append(card('🎟️ Topkapı + Harem + Santa Irene', ('✓ Presi · 2 persone', 'b-ok'), [
         '<b>Sabato 2/1 alle 09:00</b> (09:00–12:30) · visita di circa 3–3,5 ore, Harem per primo',
-        'Comprati il 19/12 sul sito ufficiale: 5.500 TL in totale, validi dal 1/1 al 31/3/2027. QR nell\'email di Milli Saraylar.'], foot([('u', 'https://mail.google.com/mail/u/rodolfo.magi@gmail.com/#all/1a28f1c4d6155cc9', 'Biglietti (email)')])))
+        'Comprati il 19/12 sul sito ufficiale: 5.500 TL in totale, validi dal 1/1 al 31/3/2027. QR nell\'email di Milli Saraylar.'], foot([('u', 'https://mail.google.com/mail/u/0/?authuser=rodolfo.magi%40gmail.com#search/rfc822msgid%3Ab10b1a72-9369-4ca2-b8e7-45763bb1c5b1%40MS01EXC4.ms.intranet', 'Biglietti (email)')])))
     t.append(card('🎟️ Cisterna Basilica', ('✓ Presi · 2 persone', 'b-ok'), [
         '<b>Sabato 2/1 alle 15:30</b> (15:30–16:15) · visita 40–50 minuti',
-        'Comprati il 19/12 sul sito ufficiale: 2 × 2.250 TL, un ingresso a persona, validi fino al 19/3/2027. QR e PDF nell\'email di Yerebatan Sarnıcı.'], foot([('u', 'https://mail.google.com/mail/u/rodolfo.magi@gmail.com/#all/1a28f239e8a36360', 'Biglietti (email)')])))
+        'Comprati il 19/12 sul sito ufficiale: 2 × 2.250 TL, un ingresso a persona, validi fino al 19/3/2027. QR e PDF nell\'email di Yerebatan Sarnıcı.'], foot([('u', 'https://mail.google.com/mail/u/0/?authuser=rodolfo.magi%40gmail.com#search/rfc822msgid%3A010201a28f239d76-0dac9a84-b451-486d-a9c2-d4d6c57d8d31-000000%40eu-west-1.amazonses.com', 'Biglietti (email)')])))
     t.append(card('🎟️ Palazzo Dolmabahçe', ('✓ Presi · 2 persone', 'b-ok'), [
         '<b>Domenica 3/1 verso le 10:30</b>, dopo la Moschea Blu · visita 2–2,5 ore',
-        'Comprati il 19/12 sul sito ufficiale: 4.800 TL in totale, validi fino al 19/3/2027. QR nell\'email di Milli Saraylar. Chiuso lunedì e 1 gennaio.'], foot([('u', 'https://mail.google.com/mail/u/rodolfo.magi@gmail.com/#all/1a28f2f649839a77', 'Biglietti (email)')])))
+        'Comprati il 19/12 sul sito ufficiale: 4.800 TL in totale, validi fino al 19/3/2027. QR nell\'email di Milli Saraylar. Chiuso lunedì e 1 gennaio.'], foot([('u', 'https://mail.google.com/mail/u/0/?authuser=rodolfo.magi%40gmail.com#search/rfc822msgid%3Ae46ebe10-f2db-4924-890e-093dab4c3180%40MS01EXC4.ms.intranet', 'Biglietti (email)')])))
     t.append(card('🎟️ Santa Sofia, galleria dei mosaici', ('In sospeso · non prenotata', 'b-warn'), [
         '<b>Eventualmente sabato 2/1 alle 14:00</b> (14:00–15:15) · 60–75 minuti più coda',
         'Avete scelto di non prenotare: se vi va, biglietto in loco (25 € a persona), mettendo in conto la coda. Museum Pass non valido, inverno 9:00–19:30, ultimo biglietto alle 19:00.'], foot([('u', 'https://booking.demmuseums.com/', 'DEM Museums, venditore autorizzato')])))
