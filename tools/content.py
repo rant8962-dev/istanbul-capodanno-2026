@@ -9,7 +9,7 @@ TEL = {
 
 # ---------------- CHECKLIST (24 rows, base state = fatto) ----------------
 CHECKLIST = [
- dict(id='documenti', fatto=False, scadenza='2026-12-20', quando='entro il 20/12', prio='Obbligatorio',
+ dict(id='documenti', fatto=True, scadenza='2026-12-20', quando='entro il 20/12', prio='Obbligatorio',
   voce='Controllare i documenti di viaggio di entrambi (CIE o passaporto)',
   orario='Controllo entro il 20 dicembre, per Rodolfo e Carlotta.',
   perche='Lascia il tempo di rimediare se un documento è in scadenza o il nome non coincide con la prenotazione Turkish, senza scoprirlo in aeroporto il 31.',
