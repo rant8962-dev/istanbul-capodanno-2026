@@ -124,11 +124,10 @@ def sec_prenotazioni():
         'Prenotazione di domenica 3 gennaio alle 20:30 annullata il 19/12',
         'Il mio consiglio per la cena di saluto: Balıkçı Sabahattin, a 5 minuti dall\'hotel. Alternative in Dove mangiare'],
         foot([('tel', 'sabahattin'), ('p', 'sabahattin'), ('a', '#mangiare', 'Dove mangiare')])))
-    c.append(card('🍽️ Cena del 31/12 · ancora da decidere', ('Decidere entro 20/12', 'b-warn'), [
-        'Opzione: Palude Sultanahmet, online alle 20:30 o 21:00, senza caparra (verificato il 12/12, nessuna prenotazione fatta)',
-        'Prima chiamare per escludere il menù fisso di Capodanno',
-        'Piano B senza prenotazione: Hocapaşa Sokak e Hafız Mustafa (24 ore)'],
-        foot([('tel', 'palude'), ('u', 'https://paludesultanahmet.com/rezervasyon', 'paludesultanahmet.com'), ('p', 'palude')])))
+    c.append(card('🍽️ Cena del 31/12 · niente prenotazione', ('Deciso', 'b-ok'), [
+        'Pasto in aereo e, se serve, un döner al volo vicino all\'hotel',
+        'Hocapaşa Sokak, Hafız Mustafa (24 ore) o Khorasani (fino alle 2:00)'],
+        foot([('p', 'hocapasa'), ('p', 'hafiz'), ('p', 'khorasani')])))
     c.append(card('♨️ Hamam Cağaloğlu · 1/1 ~18:00', ('Facoltativo · aggiunta', 'b-opt'), [
         'Aggiunta facoltativa al programma, non prenotata: The Istanbul Dream 45 min, 95 € a persona (190 € in due)',
         'Sezioni separate uomini/donne · acconto 50% · cancellazione almeno 48 ore prima',
@@ -139,7 +138,7 @@ def sec_prenotazioni():
            f'<p>In inglese, per Ilkay (via Booking): conferma dei transfer con i voli, orario di pick-up del ritorno, pagamento e sconto contanti.</p>'
            f'<pre id="hotelmsg">{E(HOTEL_MSG)}</pre></div>')
     return ('<section id="prenotazioni"><h2>Prenotazioni</h2><p class="sub">Voli, hotel, parcheggio e le cene del 2 e del 3 gennaio sono confermati. '
-            'Aperti: transfer e cena del 31. Orari locali.</p><div class="grid2">' + ''.join(c) + '</div>' + msg + '</section>')
+            'Aperto: transfer. Orari locali.</p><div class="grid2">' + ''.join(c) + '</div>' + msg + '</section>')
 
 def sec_biglietti():
     t = []
@@ -232,7 +231,7 @@ def rest(name, status, kind, desc, ls, cls=''):
 def sec_mangiare():
     g = []
     g.append(('31 dicembre · Sultanahmet e Sirkeci', [
-        rest('Palude Sultanahmet', ('Da decidere · 20:30 o 21:00', 'b-warn'), 'Ristorante vicino all\'hotel', 'Online liberi 20:30 e 21:00 anche il 31, senza caparra (verificato il 12/12). Nessuna condizione di Capodanno pubblicata: prima confermate al telefono menù alla carta e prezzi ordinari. Nessuna prenotazione fatta.', [('tel', 'palude'), ('u', 'https://paludesultanahmet.com/rezervasyon', 'Prenota online'), ('p', 'palude')]),
+        rest('Palude Sultanahmet', ('Non prenotato · solo se cambiate idea', 'b-soft'), 'Ristorante vicino all\'hotel', 'Online liberi 20:30 e 21:00 anche il 31, senza caparra (verificato il 12/12). Nessuna condizione di Capodanno pubblicata: prima confermate al telefono menù alla carta e prezzi ordinari. Nessuna prenotazione fatta.', [('tel', 'palude'), ('u', 'https://paludesultanahmet.com/rezervasyon', 'Prenota online'), ('p', 'palude')]),
         rest('Hocapaşa Sokak', ('Senza prenotazione', 'b-soft'), 'Lokanta e street food, Sirkeci', 'Vicolo di pide, kebab e lokanta economiche: la cena leggera giusta dopo l\'arrivo, e anche la sera del 1 gennaio e il pranzo del 2.', [('p', 'hocapasa')]),
         rest('Hafız Mustafa 1864, Sirkeci', ('Senza prenotazione · 24 ore', 'b-soft'), 'Pasticceria storica', 'Lokum, baklava, su böreği e tè, sede storica con posti a sedere. Perfetta anche dopo la mezzanotte.', [('p', 'hafiz')]),
     ]))
@@ -347,7 +346,7 @@ def page():
     <div class="topbar"><p class="dates">31 dicembre 2026 – 4 gennaio 2027 · base Sultanahmet</p>
       <button type="button" id="themeBtn" class="theme-btn" aria-label="Cambia tema">◐ <span id="themeLbl">Auto</span></button></div>
     <h1>Istanbul a Capodanno</h1>
-    <p class="lede">Rodolfo e Carlotta. Il 31 l'arrivo, il 1 l'Asia, il 2 Sultanahmet, Moschea Blu, Gran Bazar e Galata la sera, il 3 Dolmabahçe, Fatih e Fener. Cena del 2 confermata alle 20:30 · cene del 31 e del 3 da decidere.</p>
+    <p class="lede">Rodolfo e Carlotta. Il 31 l'arrivo, il 1 l'Asia, il 2 Sultanahmet, Moschea Blu, Gran Bazar e Galata la sera, il 3 Dolmabahçe, Fatih e Fener. Cena del 2 confermata alle 20:30 · cena del 3 da scegliere, il 31 niente prenotazione.</p>
     <div class="pills">
       <span class="pill">⏳ <span id="countdown">31 dic – 4 gen</span></span>
       <span class="pill">🛏️ Hotel Ibrahim Pasha</span>
