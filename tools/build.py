@@ -129,7 +129,7 @@ def sec_prenotazioni():
         'Prima chiamare per escludere il menù fisso di Capodanno',
         'Piano B senza prenotazione: Hocapaşa Sokak e Hafız Mustafa (24 ore)'],
         foot([('tel', 'palude'), ('u', 'https://paludesultanahmet.com/rezervasyon', 'paludesultanahmet.com'), ('p', 'palude')])))
-    c.append(card('♨️ Hamam Cağaloğlu · 1/1 ~19:00', ('Facoltativo · aggiunta', 'b-opt'), [
+    c.append(card('♨️ Hamam Cağaloğlu · 1/1 ~18:00', ('Facoltativo · aggiunta', 'b-opt'), [
         'Aggiunta facoltativa al programma, non prenotata: The Istanbul Dream 45 min, 95 € a persona (190 € in due)',
         'Sezioni separate uomini/donne · acconto 50% · cancellazione almeno 48 ore prima',
         'Prenotare entro il 27/12, se lo volete'],
@@ -347,7 +347,7 @@ def page():
     <div class="topbar"><p class="dates">31 dicembre 2026 – 4 gennaio 2027 · base Sultanahmet</p>
       <button type="button" id="themeBtn" class="theme-btn" aria-label="Cambia tema">◐ <span id="themeLbl">Auto</span></button></div>
     <h1>Istanbul a Capodanno</h1>
-    <p class="lede">Rodolfo e Carlotta. Il 31 l'arrivo, il 1 Fatih, Fener, Balat e l'Asia, il 2 Sultanahmet e Gran Bazar, il 3 Moschea Blu, Dolmabahçe e Galata. Cena del 2 confermata alle 20:30 · cene del 31 e del 3 da decidere.</p>
+    <p class="lede">Rodolfo e Carlotta. Il 31 l'arrivo, il 1 l'Asia, il 2 Sultanahmet, Moschea Blu, Gran Bazar e Galata la sera, il 3 Dolmabahçe, Fatih e Fener. Cena del 2 confermata alle 20:30 · cene del 31 e del 3 da decidere.</p>
     <div class="pills">
       <span class="pill">⏳ <span id="countdown">31 dic – 4 gen</span></span>
       <span class="pill">🛏️ Hotel Ibrahim Pasha</span>

@@ -43,6 +43,7 @@ EXACT = {
 
 # key: (display name, search query used for search fallback and for directions)
 PLACES = {
+ 'zeyrekhane': ('Zeyrekhane', 'Zeyrekhane, Zeyrek, Fatih, Istanbul'),
  'valente': ('Acquedotto di Valente', 'Valens Aqueduct, Fatih, Istanbul'),
  'zeyrek': ('Moschea Zeyrek (Pantocratore)', 'Zeyrek Mosque, Fatih, Istanbul'),
  'fatih_camii': ('Moschea di Fatih', 'Fatih Mosque, Istanbul'),
