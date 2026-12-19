@@ -102,7 +102,7 @@ def sec_prenotazioni():
         'Deluxe Double Room con colazione, via Booking.com',
         'Check-in gio 31/12 · check-out lun 4/1 entro le 12:00',
         '<b>Cancellazione gratuita fino al 28/12 alle 23:59 ora di Istanbul</b> (21:59 italiana), poi penale della prima notte',
-        'Sconto per pagamento in contanti in struttura: da confermare se vale anche per questa prenotazione'],
+        'Sconto per pagamento in contanti in struttura: confermato anche per la prenotazione Booking.com'],
         foot([('tel', 'hotel'), ('p', 'hotel')])))
     c.append(card('🚗 Parcheggio Malpensa · Planet Parking (Parkos)', ('Prenotato e pagato', 'b-ok'), [
         'Via del Gregge 19, Lonate Pozzolo',
@@ -110,11 +110,12 @@ def sec_prenotazioni():
         'Navetta di circa 5 minuti per il Terminal 1; lasciare le chiavi, tenere il biglietto del totem',
         'Cancellazione gratuita fino a 24 ore prima dell\'arrivo'],
         foot([('p', 'planet'), ('d', 'planet', 'mxp', 'driving', 'Parcheggio → T1')])))
-    c.append(card('🚐 Transfer aeroporto con l\'hotel', ('Confermare entro 27/12', 'b-warn'), [
-        'L\'hotel (Ilkay) ha già mandato i dettagli del transfer privato: manca inviare i voli per confermare andata e ritorno',
-        'Andata 31/12, TK1896 arrivo a IST alle 19:30: l\'autista aspetta dietro il gate di uscita, destinazione Sultanahmet',
-        'Ritorno 4/1, TK1895 alle 12:15: chiedere il pick-up (in programma circa 08:45) e il pagamento'],
-        foot([('a', '#messaggio', 'Messaggio pronto'), ('tel', 'hotel')])))
+    c.append(card('🚐 Transfer aeroporto con l\'hotel', ('Confermato · 140 €', 'b-ok'), [
+        'Confermato dall\'hotel il 19/12 (Ilkay, via Booking): 70 € a tratta, sul conto della camera, si paga al check-out',
+        '<b>Andata 31/12</b>, TK1896 arrivo 19:30: usciti dal terminal, all\'esterno del <b>Gate 13</b> cercate il cartello <b>"B&amp;M"</b>. Il referente chiama l\'autista e vi accompagna in ascensore al secondo piano del parcheggio (10–15 minuti)',
+        '<b>Ritorno 4/1</b>, TK1895 alle 12:15: <b>pick-up in hotel alle 08:15</b> (auto pronta 4 ore prima del volo)',
+        'Problemi: WhatsApp o telefono dell\'hotel +90 212 518 0394'],
+        foot([('tel', 'hotel'), ('d', 'hotel', 'ist', 'driving', 'Hotel → IST')])))
     c.append(card('🍽️ Cena 2/1 · Ali Ocakbaşı Karaköy', ('Confermata · 20:30', 'b-ok'), [
         'Sabato 2 gennaio alle 20:30, 2 persone · grill, Bib Gourmand (conferma anche via WhatsApp)',
         'Nessuna caparra, nessuna garanzia carta, nessuna penale di cancellazione',
@@ -133,12 +134,9 @@ def sec_prenotazioni():
         'Sezioni separate uomini/donne · acconto 50% · cancellazione almeno 48 ore prima',
         'Prenotare entro il 27/12, se lo volete'],
         foot([('tel', 'hamam'), ('u', 'https://cagalogluhamami.com.tr/en/reservation', 'Prenotazione'), ('p', 'hamam')]), cls='card-opt'))
-    msg = (f'<div class="msg" id="messaggio"><div class="msg-head"><h3>Messaggio pronto per l\'hotel</h3>'
-           f'<button type="button" class="copy-btn" data-copy="hotelmsg">Copia</button></div>'
-           f'<p>In inglese, per Ilkay (via Booking): conferma dei transfer con i voli, orario di pick-up del ritorno, pagamento e sconto contanti.</p>'
-           f'<pre id="hotelmsg">{E(HOTEL_MSG)}</pre></div>')
-    return ('<section id="prenotazioni"><h2>Prenotazioni</h2><p class="sub">Voli, hotel, parcheggio e le cene del 2 e del 3 gennaio sono confermati. '
-            'Aperto: transfer. Orari locali.</p><div class="grid2">' + ''.join(c) + '</div>' + msg + '</section>')
+    msg = ''
+    return ('<section id="prenotazioni"><h2>Prenotazioni</h2><p class="sub">Voli, hotel, transfer, parcheggio e la cena del 2 gennaio sono confermati. '
+            'Da scegliere: cena del 3. Orari locali.</p><div class="grid2">' + ''.join(c) + '</div>' + msg + '</section>')
 
 def sec_biglietti():
     t = []
@@ -271,7 +269,7 @@ def sec_mangiare():
 def sec_prima():
     budget = [('Biglietti Topkapı, Cisterna e Dolmabahçe per 2 (pagati)', '14.800 TL'), ('Santa Sofia galleria, in sospeso', '25 € a persona'), ('Hamam Cağaloğlu, facoltativo, 95 € a persona', '190 €'),
               ('Assicurazione viaggio', '~35 €'), ('eSIM Airalo', '16–18 $'), ('Trasporti: carica İstanbulkart, più qualche taxi il 1/1', '700–900 TL'),
-              ('Cene e pranzi', 'A scelta'), ('Parcheggio Planet Parking', 'Già pagato')]
+              ('Cene e pranzi', 'A scelta'), ('Transfer aeroporto andata e ritorno, al check-out', '140 €'), ('Parcheggio Planet Parking', 'Già pagato')]
     b = ''.join(f'<div class="price-row"><span>{E(a)}</span><b>{E(v)}</b></div>' for a, v in budget)
     return ('<section id="prima"><h2>Prima di partire</h2><div class="grid2">'
         + card('🩺 Salute e telefono', None, ['La tessera TEAM non vale in Turchia: assicurazione viaggio.', 'eSIM Airalo comprata e installata in Italia (blocco BTK in Turchia).',
@@ -279,7 +277,7 @@ def sec_prima():
             'Holafly non conviene: in Turchia solo illimitato, circa 20,50 $ a testa per 5 giorni, hotspot limitato a circa 0,5–1 GB al giorno.',
             'Revolut Premium: 1 GB di dati al mese incluso, valido anche in Turchia, ma per persona e per telefono (Carlotta serve il suo Premium) e non si accumula. Per 4 giorni con mappe e WhatsApp è poco: va integrato con un piano Revolut in-app (3 o 5 GB per 30 giorni, prezzo visibile solo nell\'app) o con Airalo. Non conviene attivare Premium (9,99 € al mese) solo per questo.',
             'Operatori: Fastweb Smart Passport 3,99 € al giorno per 500 MB (circa 20 € per 5 giorni e 2,5 GB) o Travel Mondo 19,99 € per 5 GB / 7 giorni; TIM in Viaggio Pass MONDO Small 19,99 € per 5 GB, 100 minuti e 100 SMS in 7 giorni.'])
-        + card('💶 Soldi', None, ['Lire turche; a bancomat e POS scegliete sempre la valuta locale.', 'Contanti per Vefa Bozacısı, mance all\'hamam e piccoli locali.', 'Hotel da pagare in struttura (sconto contanti da confermare).'])
+        + card('💶 Soldi', None, ['Lire turche; a bancomat e POS scegliete sempre la valuta locale.', 'Contanti per Vefa Bozacısı, mance all\'hamam e piccoli locali.', 'Hotel e transfer (140 €) da pagare in struttura al check-out: lo sconto per il pagamento in contanti vale anche per la prenotazione Booking.com.'])
         + card('🧥 Meteo e bagaglio', None, ['Freddo e possibile pioggia, circa 5–10 °C; tramonto verso le 17:54.', 'Scarpe impermeabili, ombrello, strati caldi per le serate sul Bosforo e la mezzanotte all\'aperto.',
             'Foulard per le moschee: spalle e ginocchia coperte.', 'Prese elettriche tipo F, come in Italia: niente adattatore.', 'Solo bagaglio a mano 8 kg a testa.'])
         + card('🏀 Basket', None, ['Nessuna partita di EuroLeague a Istanbul durante il viaggio: Anadolu Efes–Barcellona il 30/12, Efes–Fenerbahçe il 7/1.'])
