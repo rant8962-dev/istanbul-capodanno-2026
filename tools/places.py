@@ -43,6 +43,15 @@ EXACT = {
 
 # key: (display name, search query used for search fallback and for directions)
 PLACES = {
+ 'valente': ('Acquedotto di Valente', 'Valens Aqueduct, Fatih, Istanbul'),
+ 'zeyrek': ('Moschea Zeyrek (Pantocratore)', 'Zeyrek Mosque, Fatih, Istanbul'),
+ 'fatih_camii': ('Moschea di Fatih', 'Fatih Mosque, Istanbul'),
+ 'fener_school': ('Liceo Greco di Fener', 'Phanar Greek Orthodox College, Fener, Istanbul'),
+ 'mongoli': ('Santa Maria dei Mongoli', 'Church of St. Mary of the Mongols, Fener, Istanbul'),
+ 'patriarcato': ('Patriarcato Ecumenico', 'Ecumenical Patriarchate of Constantinople, Fener, Istanbul'),
+ 'iron_church': ('Chiesa bulgara di Santo Stefano', 'Bulgarian St. Stephen Church, Balat, Istanbul'),
+ 'balat': ('Balat, Merdivenli Yokuş', 'Merdivenli Yokuş, Balat, Istanbul'),
+ 'balat_tram': ('Fermata tram T5 Balat', 'Balat tram stop T5, Istanbul'),
  'sabahattin': ('Balıkçı Sabahattin', 'Balıkçı Sabahattin, Cankurtaran, Istanbul'),
  'giritli': ('Giritli', 'Giritli Restaurant, Cankurtaran, Istanbul'),
  'khorasani': ('Khorasani', 'Khorasani Restaurant, Sultanahmet, Istanbul'),
