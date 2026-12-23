@@ -268,11 +268,11 @@ def sec_mangiare():
 
 def sec_prima():
     budget = [('Biglietti Topkapı, Cisterna e Dolmabahçe per 2 (pagati)', '14.800 TL'), ('Santa Sofia galleria, in sospeso', '25 € a persona'), ('Hamam Cağaloğlu, facoltativo, 95 € a persona', '190 €'),
-              ('Assicurazione viaggio', '~35 €'), ('eSIM Airalo', '16–18 $'), ('Trasporti: carica İstanbulkart, più qualche taxi il 1/1', '700–900 TL'),
+              ('eSIM Airalo', '16–18 $'), ('Trasporti: carica İstanbulkart, più qualche taxi il 1/1', '700–900 TL'),
               ('Cene e pranzi', 'A scelta'), ('Transfer aeroporto andata e ritorno, al check-out', '140 €'), ('Parcheggio Planet Parking', 'Già pagato')]
     b = ''.join(f'<div class="price-row"><span>{E(a)}</span><b>{E(v)}</b></div>' for a, v in budget)
     return ('<section id="prima"><h2>Prima di partire</h2><div class="grid2">'
-        + card('🩺 Salute e telefono', None, ['La tessera TEAM non vale in Turchia: assicurazione viaggio.', 'eSIM Airalo comprata e installata in Italia (blocco BTK in Turchia).',
+        + card('🩺 Salute e telefono', None, ['eSIM Airalo comprata e installata in Italia (blocco BTK in Turchia).',
             'Roaming dati Fastweb/TIM spento prima dell\'atterraggio (lo Smart Passport Fastweb scatta al primo traffico dati); dati sull\'eSIM, numeri italiani attivi per chiamate, SMS, OTP e WhatsApp.',
             'Holafly non conviene: in Turchia solo illimitato, circa 20,50 $ a testa per 5 giorni, hotspot limitato a circa 0,5–1 GB al giorno.',
             'Revolut Premium: 1 GB di dati al mese incluso, valido anche in Turchia, ma per persona e per telefono (Carlotta serve il suo Premium) e non si accumula. Per 4 giorni con mappe e WhatsApp è poco: va integrato con un piano Revolut in-app (3 o 5 GB per 30 giorni, prezzo visibile solo nell\'app) o con Airalo. Non conviene attivare Premium (9,99 € al mese) solo per questo.',
