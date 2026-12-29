@@ -72,6 +72,8 @@ PLACES = {
  'eminonu_pier': ("Molo di Eminönü", "Eminönü Ferry Pier, Istanbul"),
  'kadikoy_pier': ("Molo di Kadıköy", "Kadıköy Ferry Pier, Istanbul"),
  'kabatas_pier': ("Molo di Kabataş", "Kabataş Ferry Pier, Istanbul"),
+ 'yenikapi_marmaray': ("Stazione Marmaray di Yenikapı", "Yenikapı Marmaray İstasyonu, Istanbul"),
+ 'kadikoy_metro': ("Metro M4 Kadıköy", "Kadıköy Metro İstasyonu M4, Istanbul"),
  'uskudar_pier': ("Molo di Üsküdar", "Üsküdar Ferry Pier, Istanbul"),
  'camlica_tower': ("Torre di Çamlıca", "Çamlıca Tower, Üsküdar, Istanbul"),
  'camlica_camii': ("Büyük Çamlıca Camii", "Büyük Çamlıca Camii, Üsküdar, Istanbul"),
