@@ -268,7 +268,7 @@ def sec_mangiare():
 
 def sec_prima():
     budget = [('Biglietti Topkapı, Cisterna e Dolmabahçe per 2 (pagati)', '14.800 TL'), ('Santa Sofia galleria, in sospeso', '25 € a persona'), ('Hamam Cağaloğlu, facoltativo, 95 € a persona', '190 €'),
-              ('eSIM Airalo', '16–18 $'), ('Trasporti: carica İstanbulkart, più qualche taxi il 1/1', '700–900 TL'),
+              ('eSIM Airalo illimitata 5 giorni, in hotspot per due', '14,50 €'), ('Trasporti: carica İstanbulkart, più qualche taxi il 1/1', '700–900 TL'),
               ('Cene e pranzi', 'A scelta'), ('Transfer aeroporto andata e ritorno, al check-out', '140 €'), ('Parcheggio Planet Parking', 'Già pagato')]
     b = ''.join(f'<div class="price-row"><span>{E(a)}</span><b>{E(v)}</b></div>' for a, v in budget)
     return ('<section id="prima"><h2>Prima di partire</h2><div class="grid2">'
