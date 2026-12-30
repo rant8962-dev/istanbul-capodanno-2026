@@ -81,7 +81,7 @@ CHECKLIST = [
   orario='A casa, con il Wi-Fi, insieme all\'eSIM.',
   perche='Meglio averle già pronte che scaricarle con la rete del telefono.',
   dettagli='Mappe offline di Istanbul (Google Maps), BiTaksi per i taxi del 1/1 (Çamlıca–Kadıköy, evita tassisti furbi), app Turkish Airlines con codici e carte d\'imbarco, Airalo per l\'eSIM.', links=[]),
- dict(id='checkin-tk1896', fatto=False, scadenza='2026-12-30', quando='30/12 dalle 14:35', prio='Obbligatorio',
+ dict(id='checkin-tk1896', fatto=True, scadenza='2026-12-30', quando='30/12 dalle 14:35', prio='Obbligatorio',
   voce='Check-in online TK1896 (apre 24 ore prima)',
   orario='30 dicembre alle 14:35, appena apre (chiude 90 minuti prima del volo).',
   perche='Farlo subito aumenta le possibilità di posti vicini e lascia le carte d\'imbarco salvate offline, così il 31 pensate solo a parcheggio e volo.',
