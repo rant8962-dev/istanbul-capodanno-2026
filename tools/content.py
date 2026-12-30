@@ -76,7 +76,7 @@ CHECKLIST = [
   perche='La Turchia è fuori dall\'UE e i dati a consumo costano moltissimo. Da luglio 2025 il blocco BTK rende inaffidabili siti e app di molti fornitori eSIM (Airalo e Holafly inclusi) una volta in Turchia: l\'eSIM già installata funziona, ma comprarla o ricaricarla da là può non riuscire.',
   dettagli='Airalo 5 GB / 7 giorni, circa 8–9 $ a testa (16–18 $ in due): mappe, WhatsApp, foto e social con Wi-Fi in hotel la sera; validità dalla prima connessione in Turchia. La 10 GB / 30 giorni (14,50–15,50 $) serve solo a chi fa hotspot per entrambi: in quel caso una 10 GB per chi condivide e una 5 GB per l\'altro. Dettagli su Holafly, Fastweb e TIM in Prima di partire.',
   links=[('u','https://www.airalo.com/','airalo.com')]),
- dict(id='app', fatto=False, scadenza='2026-12-30', quando='entro il 30/12', prio='Consigliato',
+ dict(id='app', fatto=True, scadenza='2026-12-30', quando='entro il 30/12', prio='Consigliato',
   voce='App utili scaricate',
   orario='A casa, con il Wi-Fi, insieme all\'eSIM.',
   perche='Meglio averle già pronte che scaricarle con la rete del telefono.',
