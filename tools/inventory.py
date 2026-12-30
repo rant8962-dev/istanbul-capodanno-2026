@@ -17,7 +17,7 @@ stops = {
 }
 facts = ["+90 212 518 0394","+90 212 511 20 02","+90 212 293 10 11","+90 212 283 00 55","+90 212 528 03 90","+90 212 292 44 55","+90 212 252 8636","+90 212 522 24 24","112",
 "reservation@sericarestaurant.com","2.750 TL","2.000 TL","25 €","1.950–2.250 TL","105 €","165 €","195 €","140 €","1.050 TL","165 TL","46,20 TL","34,40 TL","65 TL","700–900 TL",
-"95 €","190 €","~35 €","16–18 $","8–9 $","20,50 $","3,99 €","19,99 €","146–152 €","31/05/2027","3/8/2026","28/12","23:59","21:59","27/12","20/12","22/12","30/12",
+"95 €","190 €","~35 €","20,50 $","3,99 €","19,99 €","146–152 €","31/05/2027","3/8/2026","28/12","23:59","21:59","27/12","20/12","22/12","30/12",
 "13:13","15:33","17:54","Ilkay","Booking.com","Parkos","BiTaksi","Airalo","Holafly","Fastweb","TIM","BTK","TEAM","Bib Gourmand","Arda Türkmen","OpenTable","17:45","21:00","20:15",
 "Foreign Visitor","DEM","yerebatan.com","Direzione Generale delle Fondazioni","Istanbul City Card","Museum Pass","Istanbul E-pass","Istanbul Tourist Pass","tipo F","5–10 °C",
 "levrek marin","Hünkar Beğendi","Gavurdağı","lahmacun","şalgam","su böreği","boza","WhatsApp","Best regards,\nRodolfo","Facoltativo · aggiunta","Mappe offline","Smart Passport","Travel Mondo","Pass MONDO Small"]
