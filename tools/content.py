@@ -70,7 +70,7 @@ CHECKLIST = [
   perche='La lista delle strade chiuse il 31 e gli avvisi su Topkapı e sul corteo del 1 gennaio escono pochi giorni prima: controllarli in quella finestra permette di aggiustare transfer, mezzanotte e traghetto prima di partire.',
   dettagli='Strade chiuse il 31 soprattutto a Taksim/İstiklal dalle 14:00; il 1 gennaio possibili chiusure a Galata, Eminönü, Divanyolu e Sultanahmet per il corteo; eventuale apertura straordinaria di Topkapı il 1/1; orari dei traghetti del 1 gennaio, in particolare il rientro da Kadıköy verso le 17:00–17:30.',
   links=[('a','#chiusure','Vedi Chiusure')]),
- dict(id='esim', fatto=False, scadenza='2026-12-30', quando='entro il 30/12', prio='Consigliato',
+ dict(id='esim', fatto=True, scadenza='2026-12-30', quando='entro il 30/12', prio='Consigliato',
   voce='eSIM Airalo 5 GB a testa, comprata e installata prima di partire',
   orario='Comprata e installata in Italia; roaming dati Fastweb/TIM spento prima dell\'atterraggio.',
   perche='La Turchia è fuori dall\'UE e i dati a consumo costano moltissimo. Da luglio 2025 il blocco BTK rende inaffidabili siti e app di molti fornitori eSIM (Airalo e Holafly inclusi) una volta in Turchia: l\'eSIM già installata funziona, ma comprarla o ricaricarla da là può non riuscire.',
