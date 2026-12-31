@@ -9,7 +9,7 @@ places = ["Planet Parking","Via del Gregge 19","Lonate Pozzolo","Malpensa","Term
 "Sen'den Karaköy","Nato Lokantası","Hotel Mara","Beyoğlu","Fama Karaköy","Kızılkayalar","Nevizade","Corno d'Oro","Bosforo","Consolato Generale d'Italia",
 "Anadolu Efes","Fenerbahçe","Barcellona","Marmaray","İznik","Medusa"]
 stops = {
- "31/12":["11:30","Planet Parking","14:35","TK1896","19:30","20:15","Transfer","21:00","Check-in Hotel Ibrahim Pasha","Palude","23:30–00:30","Mezzanotte"],
+ "31/12":["11:30","Planet Parking","14:35","TK1896","19:30","20:15","Transfer","21:00","Check-in Hotel Ibrahim Pasha","Palude","23:15–00:30","Mezzanotte"],
  "1/1":["Colazione","9:30","10:15","Üsküdar","11:00","Traghetto da Eminönü per Kadıköy","11:15","Torre di Çamlıca","11:30","Sbarco a Kadıköy","12:30","Taxi da Çamlıca a Kadıköy","13:00","Çiya","14:30","Mercato di Kadıköy","15:30","Moda","16:45","17:00–17:30","Traghetto di rientro","~18:00","Hamam Cağaloğlu","~19:30","Cena libera"],
  "2/1":["08:45","Partenza dall'hotel","Ippodromo","09:00","09:00–12:30","Topkapı + Harem + Santa Irene","12:30–12:45","12:45–13:45","Pranzo leggero","14:00–15:15","Santa Sofia, galleria","15:30–16:15","Cisterna Basilica","16:35–18:15","Gran Bazar","18:30–19:45","Pausa in hotel","Vefa Bozacısı","20:30","Ali Ocakbaşı"],
  "3/1":["08:30–09:00","Moschea Blu","Tram T1 Sultanahmet → Kabataş","09:45–12:15/12:30","10:30","Palazzo Dolmabahçe","~12:30","Verso Eminönü","~12:50","Bazar delle Spezie","Rüstem Paşa","13:15","13:30","Hamdi","14:30","15:30","Süleymaniye","15:45","Galata e Karaköy","18:15","Pausa e check-in del ritorno","20:30","Serica","07:15"],

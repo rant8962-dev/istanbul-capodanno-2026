@@ -107,6 +107,10 @@ PLACES = {
  'rakofoli': ("Rakofoli", "Rakofoli, Karaköy, Istanbul"),
  'mukellef': ("Mükellef Karaköy", "Mükellef Karaköy, Istanbul"),
  'senden': ("Sen'den Karaköy", "Sen'den Karaköy, Istanbul"),
+ 'sarayburnu': ("Sarayburnu", "Sarayburnu Parkı, Fatih, Istanbul"),
+ 'sirkeci_pier': ("Lungomare di Sirkeci", "Sirkeci İskelesi, Fatih, Istanbul"),
+ 'nisantasi_sq': ("Piazza Abdi İpekçi, Nişantaşı", "Abdi İpekçi Caddesi, Nişantaşı, Şişli, Istanbul"),
+ 'vezneciler': ("Metro Vezneciler (M2)", "Vezneciler Metro İstasyonu, Fatih, Istanbul"),
  'consolato': ("Consolato Generale d'Italia a Istanbul", "Consolato Generale d'Italia, İstiklal Caddesi, Istanbul"),
 }
 
