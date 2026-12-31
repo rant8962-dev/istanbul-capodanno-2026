@@ -111,6 +111,8 @@ PLACES = {
  'sirkeci_pier': ("Lungomare di Sirkeci", "Sirkeci İskelesi, Fatih, Istanbul"),
  'nisantasi_sq': ("Piazza Abdi İpekçi, Nişantaşı", "Abdi İpekçi Caddesi, Nişantaşı, Şişli, Istanbul"),
  'vezneciler': ("Metro Vezneciler (M2)", "Vezneciler Metro İstasyonu, Fatih, Istanbul"),
+ 'sirkeci_marmaray': ("Stazione Sirkeci (Marmaray B1)", "Sirkeci Marmaray İstasyonu, Fatih, Istanbul"),
+ 'ayrilik_cesmesi': ("Ayrılık Çeşmesi (Marmaray B1 / M4)", "Ayrılık Çeşmesi İstasyonu, Kadıköy, Istanbul"),
  'consolato': ("Consolato Generale d'Italia a Istanbul", "Consolato Generale d'Italia, İstiklal Caddesi, Istanbul"),
 }
 
